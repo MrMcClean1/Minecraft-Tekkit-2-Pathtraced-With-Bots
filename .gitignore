@@ -1,0 +1,20 @@
+# Build and Gradle artifacts
+.gradle/
+build/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+!pathtracer/gradle/wrapper/gradle-wrapper.jar
+
+# Local runtime / logs / cache
+logs/
+crash-reports/
+saves/
+world/
+.cache/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.log
